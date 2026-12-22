@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body{
+            background: #F0EDFF;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+        .con{
+            height: 140vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 20px;
+            gap: 20px;
+            
+        }
+        .left{
+            width: 20%;
+            height: 140vh;
+           
+            border-radius: 20px;
+            /* border: 1px solid black; */
+            align-items: center;
+        }
+        .right{
+            height: 140vh;
+            width: 80%;
+            /* border: 1px solid black; */
+            border-radius: 20px;
+            
+            background: #fffff;
+
+        }
+        .box1, .box2, .box3, .box4,.box5, .box6, .box7, .box8,.box9, .box10, .box11, .box12 {
+            height: 10vh;
+            border: 1px solid black;
+            width: 90%;
+            border-radius: 15px;
+             background: #10172A;
+            margin: 10px 10px 10px 10px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+}
+        
+        .left a {
+            text-decoration: none;
+            color: white;
+            font-size: 16px;
+            font-weight: bold;
+            margin: 10px 10px 10px 10px;    
+        }
+
+        .upper{
+           height: 65vh;
+            width: 90%;
+            /* border: 1px solid black; */
+             border-radius: 30px;
+             margin: auto;
+             margin-top: 20px;
+             margin-bottom: 20px; 
+              background: #10172A;
+              padding: 25px;
+        }
+         .upper h3 {
+            color: #ffff;
+            font-size: 23px;
+            margin-bottom: 25px;
+            border-bottom: 2px solid #7657D5;
+            padding-bottom: 15px;
+            text-align: center;
+        }
+        .upper pre {
+            color: #E0D9FF;
+            border-radius: 15px;
+            font-size: 18px;
+            line-height: 1.8;
+        }
+         .lower{
+           height: 65vh;
+            width: 90%;
+            border: 1px solid #dcd5f5;
+            border-radius: 30px;
+             margin: auto;
+             margin-top: 20px;
+             margin-bottom: 20px;
+             background: #10172A;
+             padding: 25px;
+        
+            
+        }
+        .lower h3 {
+            color: #ffff;
+            font-size: 23px;
+            margin-bottom: 20px;
+            border-bottom: 2px solid #7657D5;
+            padding-bottom: 15px;
+            text-align: center;
+        }
+
+        .lower pre {
+            color: #70E1A1;
+            padding: 25px;
+            border-radius: 15px;
+            font-size: 18px;
+            line-height: 1.8;
+        }
+
+    </style>
+</head>
+<body>
+    <div class="con">
+        <div class="left">
+            <div class="box1">
+                <a href="index.html" target="all">Assignment 1</a>
+            </div>
+            <div class="box2">
+                <a href="assignment2.html" target="all">Assignment 2</a>
+            </div>
+            <div class="box3">
+                <a href="assignment3.html" target="all">Assignment 3</a>
+            </div>
+            <div class="box4">
+                <a href="assignment4.html" target="all">Assignment 4</a>
+            </div>
+            <div class="box5">
+                <a href="assignment5.html" target="all">Assignment 5</a>
+            </div>
+            <div class="box6">
+                <a href="assignment6.html" target="all">Assignment 6</a>
+            </div>
+            <div class="box7">
+                <a href="assignment7.html" target="all">Assignment 7</a>
+            </div>
+            <div class="box8">
+                <a href="assignment8.html" target="all">Assignment 8</a>
+            </div>
+            <div class="box9">
+                <a href="assignment9.html" target="all">Assignment 9</a>
+            </div>
+            <div class="box10">
+                <a href="assignment10.html" target="all">Assignment 10</a>
+            </div>
+            <div class="box11">
+                <a href="assignment11.html" target="all">Assignment 11</a>
+            </div>
+            <div class="box12">
+                <a href="assignment12.html" target="all">Assignment 12</a>
+            </div>
+
+        </div>
+        <div class="right">
+           
+            <div class="upper">
+                <h3>Write a shell script to input a three digit number and print sum of its digits. </h3>
+                    <pre>
+                       echo "Enter three digit Number"
+                       read number
+                       sum=0
+                       while [ $number -gt 0 ]
+                       do
+                       digit=$((number%10))
+                       sum=$((sum+digit))
+                       number=$((number/10))
+                       done
+                       echo "Sum of three digit Number is $sum"
+ 
+                    </pre>
+            </div>
+            <div class="lower">
+                <h3>Output</h3>
+                    <pre>
+                       Enter three digit Number
+                       123
+                       Sum of three digit Number is 6
+                    </pre>    
+            </div>
+        </div>
+    </div>
+    
+</body>
+</html>
